@@ -3,7 +3,8 @@ title: "Claude CodeとCodexとagyの世話係を辞めました。"
 emoji: "🐋"
 type: "tech"
 topics: ["ai", "codex", "claudecode", "llm"]
-published: false
+published: true
+published_at: "2026-12-17 19:00"
 created_at: "2026-12-17"
 updated_at: "2026-12-17"
 ---
