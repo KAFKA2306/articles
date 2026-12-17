@@ -1,5 +1,5 @@
 ---
-title: "「どのリポジトリだっけ？」がなくなった。Orcaで変わったAI開発"
+title: "AIを増やしたら、人間がボトルネックになった。Orcaで変わった開発生活"
 emoji: "🐋"
 type: "tech"
 topics: ["ai", "codex", "claudecode", "llm"]
