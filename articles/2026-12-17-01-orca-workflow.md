@@ -1,5 +1,5 @@
 ---
-title: "AIを増やしたら、人間がボトルネックになった。Orcaで変わった開発生活"
+title: "Claude CodeとCodexとagyの世話係を辞めました。"
 emoji: "🐋"
 type: "tech"
 topics: ["ai", "codex", "claudecode", "llm"]
@@ -20,7 +20,7 @@ AIを増やすたびに、人間が優秀な進捗管理係になっていく。
 
 https://github.com/stablyai/orca
 
-## Claude CodeもCodexも一緒に使える
+## Claude CodeもCodexもagyも一緒に使える
 
 自分はClaude Code、Codex、ローカルLLMを使い分けている。
 
